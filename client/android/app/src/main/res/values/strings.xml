@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AI Test Agent</string>
+    <string name="accessibility_service_description">AI 自动化测试服务 - 用于执行 UI 自动化测试任务，操作被测应用的界面元素</string>
+    <string name="accessibility_service_label">AI 测试 Agent 无障碍服务</string>
+</resources>
